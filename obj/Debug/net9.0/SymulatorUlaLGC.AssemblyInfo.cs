@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SymulatorUlaLGC")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4e086c7a3ea940cf5ed63d0fa1c749440901e728")]
 [assembly: System.Reflection.AssemblyProductAttribute("SymulatorUlaLGC")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SymulatorUlaLGC")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
