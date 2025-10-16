@@ -1,0 +1,14 @@
+C:\Users\3p\Downloads\pszczolki-4p-LGC-main\obj\Debug\net9.0\SymulatorUlaLGC.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\3p\Downloads\pszczolki-4p-LGC-main\obj\Debug\net9.0\SymulatorUlaLGC.AssemblyInfoInputs.cache
+C:\Users\3p\Downloads\pszczolki-4p-LGC-main\obj\Debug\net9.0\SymulatorUlaLGC.AssemblyInfo.cs
+C:\Users\3p\Downloads\pszczolki-4p-LGC-main\obj\Debug\net9.0\SymulatorUlaLGC.csproj.CoreCompileInputs.cache
+C:\Users\3p\Downloads\pszczolki-4p-LGC-main\bin\Debug\net9.0\SymulatorUlaLGC.exe
+C:\Users\3p\Downloads\pszczolki-4p-LGC-main\bin\Debug\net9.0\SymulatorUlaLGC.deps.json
+C:\Users\3p\Downloads\pszczolki-4p-LGC-main\bin\Debug\net9.0\SymulatorUlaLGC.runtimeconfig.json
+C:\Users\3p\Downloads\pszczolki-4p-LGC-main\bin\Debug\net9.0\SymulatorUlaLGC.dll
+C:\Users\3p\Downloads\pszczolki-4p-LGC-main\bin\Debug\net9.0\SymulatorUlaLGC.pdb
+C:\Users\3p\Downloads\pszczolki-4p-LGC-main\obj\Debug\net9.0\SymulatorUlaLGC.dll
+C:\Users\3p\Downloads\pszczolki-4p-LGC-main\obj\Debug\net9.0\refint\SymulatorUlaLGC.dll
+C:\Users\3p\Downloads\pszczolki-4p-LGC-main\obj\Debug\net9.0\SymulatorUlaLGC.pdb
+C:\Users\3p\Downloads\pszczolki-4p-LGC-main\obj\Debug\net9.0\SymulatorUlaLGC.genruntimeconfig.cache
+C:\Users\3p\Downloads\pszczolki-4p-LGC-main\obj\Debug\net9.0\ref\SymulatorUlaLGC.dll

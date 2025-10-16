@@ -6,10 +6,12 @@ using System.Threading.Tasks;
 
 namespace SymulatorUlaLGC.Models
 {
-    internal class IDefender
-    {
-        void DefendHive(int attackStrength)
-        int DefenseStrength { get; }
-        bool IsOnGuard { get; set; }
-    }
+        public interface IDefender
+        {
+            int DefenseStrength { get; }
+            bool IsOnGuard { get; set; }
+
+            void DefendHive(int attackStrength);
+        }
+
 }

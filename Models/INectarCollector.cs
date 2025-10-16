@@ -6,11 +6,12 @@ using System.Threading.Tasks;
 
 namespace SymulatorUlaLGC.Models
 {
-    internal class INectarCollector
-    {
-        int CollectNectar();
-        int CollectionEfficiency { get; }
+        public interface INectarCollector
+        {
+            int CollectionEfficiency { get; }
+            bool CanCollect { get; }
 
-        bool CanCollect { get; }
-    }
+            int CollectNectar();
+        }
+
 }

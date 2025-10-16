@@ -6,10 +6,12 @@ using System.Threading.Tasks;
 
 namespace SymulatorUlaLGC.Models
 {
-    internal class ICaretaker
-    {
-        void CareForYoung(int youngBeesCount)
-        int CareTakingCapacity { get; }
-        bool isCareTaking { get; set; }
-    }
+        public interface ICaretaker
+        {
+            int CaretakingCapacity { get; }
+            bool IsCaretaking { get; set; }
+
+            void CareForYoung(int youngBeesCount);
+        }
+
 }
